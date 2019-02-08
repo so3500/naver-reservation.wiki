@@ -19,14 +19,14 @@
 - Miscellaneous Core API improvements
 
 
+[테스트로 감](#테스트)
 
 
 
 
 
 
-
-### forEach() method in Iterable interface (enhanced for loop)
+### <a id="for-each"></a>forEach() method in Iterable interface (enhanced for loop)
 
 ##### 전통적으로
 
@@ -58,6 +58,9 @@ List<String> targetList = new ArrayList<String>();
             return true;
         }).collect(Collectors.toList());
 ```
+
+# 테스트
+
 
 
 
